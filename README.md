@@ -17,7 +17,11 @@ Canlı Kur (Pro).
 5. `https://yasintuncel.github.io/cash-notess-rates/rates.json` açılıyorsa hazırdır.
    Kullanıcı adı ya da depo adı farklıysa uygulamadaki `LiveRates.feedUrl`'ü güncelle.
 
-Sonrasında iş günlerinde 15:15 UTC'de kendiliğinden yenilenir.
+Sonrasında her gün 04:23, 10:23, 16:23 ve 22:23 UTC'de kendiliğinden yenilenir.
+GitHub zamanlanmış işleri saatlerce geciktirebilir ya da atlayabilir; kaçan yayını
+sonraki kapatır. İş, yayımladığı `rates.json`'ı günde bir kez depoya da yazar:
+GitHub, 60 gün hareketsiz kalan public depoda zamanlamayı kapatır. Bu yüzden
+depoya push etmeden önce `git pull` gerekir.
 
 ## Biçim
 
